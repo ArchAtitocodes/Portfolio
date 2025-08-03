@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eng. Stephen Odhiambo | Portfolio</title>
+  <style>
+    :root {
+      --primary-color: #004aad;
+      --primary-hover: #003a8d;
+      --secondary-color: #007bff;
+      --secondary-hover: #0069d9;
+      --background-color: #f4f9ff;
+      --card-background: white;
+      --text-color: #333;
+      --card-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      --border-color: #e0e0e0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: var(--background-color);
+      color: var(--text-color);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--primary-color);
+      color: white;
+      text-align: center;
+      padding: 2.5em 1em;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    img.profile {
+      width: 200px; /* Increased size */
+      height: 200px; /* Increased size */
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid white;
+      margin-top: 1em;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 0 1em;
+    }
+
+    section {
+      padding: 2.5em 0;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    h2 {
+      color: var(--primary-color);
+      margin-bottom: 0.5em;
+      border-left: 4px solid var(--primary-color);
+      padding-left: 10px;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5em;
+    }
+
+    .card {
+      background: var(--card-background);
+      padding: 1.5em;
+      border-radius: 10px;
+      box-shadow: var(--card-shadow);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+
+    .card h3 {
+      color: var(--primary-color);
+      margin-top: 0;
+    }
+
+    .project-link, .cv-link, form button {
+      display: inline-block;
+      padding: 12px 24px;
+      color: white;
+      text-decoration: none;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      text-align: center;
+      transition: background-color 0.3s ease;
+    }
+
+    .project-link, form button {
+      background-color: var(--primary-color);
+    }
+
+    .cv-link {
+      background-color: var(--secondary-color);
+    }
+
+    .project-link:hover, form button:hover {
+      background-color: var(--primary-hover);
+    }
+
+    .cv-link:hover {
+      background-color: var(--secondary-hover);
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1em;
+    }
+
+    form input, form textarea {
+      padding: 12px;
+      border: 1px solid var(--border-color);
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    form input:focus, form textarea:focus {
+      outline: none;
+      border-color: var(--primary-color);
+      box-shadow: 0 0 5px rgba(0, 74, 173, 0.2);
+    }
+
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .social-links img {
+      width: 50px;
+      height: 50px;
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .social-links a:hover img {
+      transform: scale(1.2);
+    }
+
+    footer {
+      text-align: center;
+      background: var(--primary-color);
+      color: white;
+      padding: 1.5em;
+    }
+
+    ul.no-bullets {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    ul.no-bullets li {
+      margin-bottom: 0.5em;
+    }
+
+    .lang-icon {
+      vertical-align: middle;
+      margin-right: 8px;
+      width: 24px;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 1.8em; }
+      h2 { font-size: 1.5em; }
+      .project-link, .cv-link {
+        width: 100%;
+        box-sizing: border-box;
+      }
+      main { padding: 0 0.5em; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="atito.jpg" alt="Stephen's Photo" class="profile">
+    <h1>Eng. Stephen Odhiambo</h1>
+    <p>Full Stack Software Engineer | Civil Engineer (Building Technician)</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>About Me</h2>
+      <p><strong>Am a Full Stack Software Developer and Civil Engineer (Builder Technician).<br>
+         With 5 years experience, Passionate about building practicals using tech tools,</br> real-world solutions through tech and infrastructure.</br></strong></p>
+    </section>
+
+    <section>
+      <div class="card">
+    <h3>Skills</h3>
+    <ul>
+        <li>Full Stack Web Development</li>
+        <li>API Design & Integration (REST, JSON)</li>
+        <li>Database Management (SQL, MySQL)</li>
+        <li>Version Control with Git & GitHub</li>
+        <li>UI/UX Design Principles</li>
+        <li>Responsive Web Design</li>
+        <li>Problem-Solving</li>
+        <li>Project Management</li>
+        <li>Expert in architecture and structural CAD Software operations</li>
+    </ul>
+    <h3>Tools & Platforms</h3>
+    <ul>
+        <li><strong>Web Technologies:</strong> RESTful APIs, Git & GitHub (Version Control).</li>
+        <li><strong>Development Tools:</strong> VS Code, Debugging Tools.</li>
+        <li><strong>Databases (Conceptual):</strong> MySQL principles (querying, design).</li>
+        <li><strong>Project Management:</strong> Agile, Problem Solving, Project Planning.</li>
+        <li><strong>General Computing:</strong> Proficient with Microsoft Office, Google Workspace, Windows, Linux basics.</li>
+    </ul>
+  </div>
+</section>
+
+    <section>
+      <h2>Programming Languages</h2>
+      <div class="card">
+        <ul class="no-bullets">
+          <li>
+            <img src="py.jpg" alt="Python" class="lang-icon">
+            <strong>Python</strong> : Expert
+          </li>
+          <li>
+            <img src="JS.jpg" alt="JavaScript" class="lang-icon">
+            <strong>JavaScript</strong> : Expert
+          </li>
+          <li>
+            <img src="html.jpg" alt="HTML" class="lang-icon">
+            <strong>HTML:5</strong> : Expert
+            </li>
+           <li> 
+            <img src="css.jpg" alt="CSS" class="lang-icon">
+            <strong>CSS:3</strong> : Expert
+          </li>
+          <li> 
+            <img src="php.jpg" alt="php" class="lang-icon">
+            <strong>PHP</strong> : Expert
+          </li>
+          <li>
+            <img src="R.png" alt="Rust" class="lang-icon">
+            <strong>Rust</strong> : Intermediate
+          </li>
+          <li>
+            <img src="backup-mysql-database-using-mysqldump-command.png" alt="SQL" class="lang-icon">
+            <strong>SQL</strong> : Expert
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Educational Background</h2>
+      <div class="card">
+        <ul class="no-bullets">
+          <li><strong>2025-PLP Academy</strong> – Software Engineering</li>
+          <li><strong>2021-Mawego Technical Training Institute</strong> – Diploma in Building Technology</li>
+          <li><strong>2015-Rioma Digital Center</strong> – Certificate in Computer Applications & CAD Softwares</li>
+        </ul>
+        <section id="experience">
+          <h2>Professional Background</h2>
+          <h3>Applying Engineering Principles to Software Development</h3>
+          <p>With 5 years in project execution, I brings valuable experience in structured problem-solving and meticulous planning to software development.</p>
+          <h3>Project Execution & Supervision (5 Years)</h3>
+          <ul>
+              <li>Oversaw complex technical projects, ensuring adherence to designs and timely, budget-compliant completion. </li>
+              <li>Managed resources and workflows for efficient execution and detailed specification compliance.</li>
+              <li>Managed daily operations, coordinating teams and ensuring adherence to project specifics, resolving unforeseen technical and logistical challenges.</li>
+              <li>Developed systematic problem-solving skills by efficiently resolving complex on-site challenges, applicable to software debugging.</li>
+              <li>Honed exceptional attention to detail and precision, valuable for writing clean, error-free code and building robust applications.</li>
+          </ul>
+      </section>
+        <a href="STEPHEN ODHIAMBO CV.pdf" download="Stephen_Odhiambo_CV" class="cv-link">Download CV</a>
+      </div>
+    </section>
+    <section>
+      <h2>Interests</h2>
+      <p>Passionate about using technology to improve efficiency in construction and engineering. Interested in building tools for project management, data analysis, and exploring innovative tech solutions.</p>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="grid-container">
+        <div class="card">
+          <h3>Personal Portfolio</h3>
+          <p>The project is the nice portfolio in front of you, with a responsive, single-page application showcasing my professional skills, experience, and projects. It demonstrates proficiency in front-end web development and clean, modern design principles.</p>
+          <a href="https://github.com/your-github-profile/portfolio" target="_blank" class="project-link">View on GitHub</a>
+        </div>
+        <div class="card">
+          <h3>C2 Server Web Backend (Python/Flask)</h3>
+          <p>A conceptual Command and Control (C2) server web backend developed using Python and the Flask microframework. This project focuses on building a robust and scalable API for managing simulated agents, handling encrypted communication, and processing command execution, demonstrating expertise in backend logic, API design, and data handling.</p>
+          <ul>
+              <li><strong>Key Technologies:</strong> Python, Flask, RESTful APIs, SQLite/PostgreSQL (conceptual), Encryption Libraries (e.g., PyCryptodome), Basic Authentication (conceptual), Logging (all logs are stored in the USB drive).</li>
+              <li><strong>Learnings/Focus:</strong> Backend architecture, API development, Data persistence, Secure communication principles, Asynchronous processing, Scalability considerations.</li>
+          </ul>
+          <a href="https://archatitocodes.github.io/C2_SEVER/" target="_blank" class="project-link">View on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <div class="card">
+        <p>I would love to connect and discuss potential collaborations or opportunities. Feel free to reach out via email or social platforms.</p>
+
+        <div class="social-links">
+          <a href="https://github.com/ArchAtitocodes" target="_blank">
+            <img src="github.jpg" alt="GitHub">
+          </a>
+          <a href="
+https://www.linkedin.com/posts/stephen-odhiambo-793900375_its-been-a-while-since-i-started-my-role-activity-7351906459586080768-Va82?utm_source=share&utm_medium=member_android&rcm=ACoAAFzcQF8B10C4nULDdEod11mJdzUslWaSAHQ
+" target="_blank">
+            <img src="Lkn2.jpg" alt="LinkedIn">
+          </a>
+        </div>
+
+        <p><strong>Email:</strong>stephenodhiambo008@gmail.com</p>
+        <p><strong>Phone:</strong> +254 701453230/+254 708931159</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact Form</h2>
+      <div class="card">
+        <form action="#" method="POST">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Eng. Stephen Odhiambo – Portfolio
+  </footer>
+
+</body>
+</html>
